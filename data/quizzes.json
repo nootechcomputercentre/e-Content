@@ -1,0 +1,911 @@
+[
+    {
+        "number": 1,
+        "title": "Chapter 1 Quiz",
+        "items": [
+            {
+                "question": "1. Processing of data is done by a computer according to a set of \t\t\t                                       instructions called____________",
+                "answers": [
+                    {
+                        "text": "Programs",
+                        "correct": true
+                    },
+                    {
+                        "text": "Algorithms",
+                        "correct": false
+                    },
+                    {
+                        "text": "Softwares",
+                        "correct": false
+                    },
+                    {
+                        "text": "Hardwares",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "2. The three components of Central Processing Unit are:",
+                "answers": [
+                    {
+                        "text": "Control Unit, ALU, Input Devices",
+                        "correct": false
+                    },
+                    {
+                        "text": "ALU,Control Unit, Output Devices",
+                        "correct": false
+                    },
+                    {
+                        "text": "Control Unit, ALU, Memory",
+                        "correct": true
+                    },
+                    {
+                        "text": "Memory, Control Unit, Processor",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "3. One byte is equal to_________",
+                "answers": [
+                    {
+                        "text": "1 bit",
+                        "correct": false
+                    },
+                    {
+                        "text": "8 bits",
+                        "correct": true
+                    },
+                    {
+                        "text": "4 bits",
+                        "correct": false
+                    },
+                    {
+                        "text": "6 bits",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "4. Which memory is used to store the data permanently?",
+                "answers": [
+                    {
+                        "text": "Random Access Memory",
+                        "correct": false
+                    },
+                    {
+                        "text": "Main Memory",
+                        "correct": false
+                    },
+                    {
+                        "text": "Physical Memory",
+                        "correct": false
+                    },
+                    {
+                        "text": "Secondary Memory",
+                        "correct": true
+                    }
+                ]
+            },
+            {
+                "question": "5. Which one of these is not a Characteristic of Computers?",
+                "answers": [
+                    {
+                        "text": "Faithful",
+                        "correct": true
+                    },
+                    {
+                        "text": "Precision",
+                        "correct": false
+                    },
+                    {
+                        "text": "Consistency",
+                        "correct": false
+                    },
+                    {
+                        "text": "Versatility",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "6. In Virtual reality systems how many senses are controlled by the computer?",
+                "answers": [
+                    {
+                        "text": "Five",
+                        "correct": false
+                    },
+                    {
+                        "text": "Seven",
+                        "correct": false
+                    },
+                    {
+                        "text": "Two",
+                        "correct": false
+                    },
+                    {
+                        "text": "Three",
+                        "correct": true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "number": 2,
+        "title": "Chapter 2 Quiz",
+        "items": [
+            {
+                "question": "1. If more than one user is working on the computer it is called ____________.",
+                "answers": [
+                    {
+                        "text": "Multiuser",
+                        "correct": true
+                    },
+                    {
+                        "text": "Multiport",
+                        "correct": false
+                    },
+                    {
+                        "text": "Multitasking",
+                        "correct": false
+                    },
+                    {
+                        "text": "Mutics",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "2. A computer icon is a graphical symbol that represents _______________",
+                "answers": [
+                    {
+                        "text": "Operating System",
+                        "correct": false
+                    },
+                    {
+                        "text": "Property",
+                        "correct": true
+                    },
+                    {
+                        "text": "Mouse",
+                        "correct": false
+                    },
+                    {
+                        "text": "CPU",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "3. Wall paper is a picture/image displayed in the __________ of your desktop.?",
+                "answers": [
+                    {
+                        "text": "foreground",
+                        "correct": false
+                    },
+                    {
+                        "text": "Higherground",
+                        "correct": false
+                    },
+                    {
+                        "text": "lowerground",
+                        "correct": false
+                    },
+                    {
+                        "text": "background",
+                        "correct": true
+                    }
+                ]
+            },
+            {
+                "question": "4.The display area of Windows Explorer is divided in to how many panes?",
+                "answers": [
+                    {
+                        "text": "3",
+                        "correct": false
+                    },
+                    {
+                        "text": "4",
+                        "correct": false
+                    },
+                    {
+                        "text": "6",
+                        "correct": false
+                    },
+                    {
+                        "text": "2",
+                        "correct": true
+                    }
+                ]
+            },
+            {
+                "question": "5. How many characters can a filename comprise of including spaces?",
+                "answers": [
+                    {
+                        "text": "512",
+                        "correct": false
+                    },
+                    {
+                        "text": "1024",
+                        "correct": false
+                    },
+                    {
+                        "text": "255",
+                        "correct": true
+                    },
+                    {
+                        "text": "2048",
+                        "correct": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "number": 3,
+        "title": "Chapter 3 Quiz",
+        "items": [
+            {
+                "question": "1. A word processor enables you to make changes to a document without _________ the entire document.",
+                "answers": [
+                    {
+                        "text": "Writing",
+                        "correct": false
+                    },
+                    {
+                        "text": "Reading",
+                        "correct": false
+                    },
+                    {
+                        "text": "Understanding",
+                        "correct": false
+                    },
+                    {
+                        "text": "Retyping",
+                        "correct": true
+                    }
+                ]
+            },
+            {
+                "question": "2.The small horizontal line in the window is called __________",
+                "answers": [
+                    {
+                        "text": "Endmark",
+                        "correct": true
+                    },
+                    {
+                        "text": "Cursor",
+                        "correct": false
+                    },
+                    {
+                        "text": "Insertion Point",
+                        "correct": false
+                    },
+                    {
+                        "text": "Text Point",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "3. A__________ menu lists specific operations that you can perform",
+                "answers": [
+                    {
+                        "text": "Updown",
+                        "correct": false
+                    },
+                    {
+                        "text": "Pulldown",
+                        "correct": true
+                    },
+                    {
+                        "text": "Open",
+                        "correct": false
+                    },
+                    {
+                        "text": "File",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "4. By pressing this button you can_______ the immediate previous action that you have performed.",
+                "answers": [
+                    {
+                        "text": "Redo",
+                        "correct": false
+                    },
+                    {
+                        "text": "Not to",
+                        "correct": false
+                    },
+                    {
+                        "text": "Undo",
+                        "correct": true
+                    },
+                    {
+                        "text": "Yes do",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "5. The default page orientation in Word is ________ mode.",
+                "answers": [
+                    {
+                        "text": "Landscape",
+                        "correct": false
+                    },
+                    {
+                        "text": "Sunsacpe",
+                        "correct": false
+                    },
+                    {
+                        "text": "MoonScape",
+                        "correct": false
+                    },
+                    {
+                        "text": "Potrait",
+                        "correct": true
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "number": 4,
+        "title": "Chapter 4 Quiz",
+        "items": [
+            {
+                "question": "1. A __________ is a collection of spreadsheet pages.",
+                "answers": [
+                    {
+                        "text": "Workbook",
+                        "correct": true
+                    },
+                    {
+                        "text": "Artbook",
+                        "correct": false
+                    },
+                    {
+                        "text": "Worksheet",
+                        "correct": false
+                    },
+                    {
+                        "text": "Documnet",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "2. ____________ Addressing refers to the value in a cell rather than the position of the cell.",
+                "answers": [
+                    {
+                        "text": "Mixed",
+                        "correct": false
+                    },
+                    {
+                        "text": "Absolute",
+                        "correct": true
+                    },
+                    {
+                        "text": "Relative",
+                        "correct": false
+                    },
+                    {
+                        "text": "None of the above",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "3. Formulas always start with the ________ sign.",
+                "answers": [
+                    {
+                        "text": "Less than",
+                        "correct": false
+                    },
+                    {
+                        "text": "Greater than",
+                        "correct": false
+                    },
+                    {
+                        "text": "Equal to",
+                        "correct": true
+                    },
+                    {
+                        "text": "Less than or equal to",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "4. Both absolute and relative addressing are possible in a________",
+                "answers": [
+                    {
+                        "text": "Toolbar",
+                        "correct": false
+                    },
+                    {
+                        "text": "Tooltip",
+                        "correct": false
+                    },
+                    {
+                        "text": "Chart",
+                        "correct": false
+                    },
+                    {
+                        "text": "Formula",
+                        "correct": true
+                    }
+                ]
+            },
+            {
+                "question": "5. ___________are constructed with data points and data  series.",
+                "answers": [
+                    {
+                        "text": "Rectangles",
+                        "correct": false
+                    },
+                    {
+                        "text": "Charts",
+                        "correct": true
+                    },
+                    {
+                        "text": "Lines",
+                        "correct": false
+                    },
+                    {
+                        "text": "Circles",
+                        "correct": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "number": 5,
+        "title": "Chapter 5 Quiz",
+        "items": [
+            {
+                "question": "1. A physical connection to the network is made by putting a ________ inside the computer and connecting it to the network cable.",
+                "answers": [
+                    {
+                        "text": "NIC",
+                        "correct": true
+                    },
+                    {
+                        "text": "PLC",
+                        "correct": false
+                    },
+                    {
+                        "text": "CNC",
+                        "correct": false
+                    },
+                    {
+                        "text": "None of the above",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "2. Geometric arrangement of devices on the network is called _________",
+                "answers": [
+                    {
+                        "text": "Connection",
+                        "correct": false
+                    },
+                    {
+                        "text": "Topology",
+                        "correct": true
+                    },
+                    {
+                        "text": "Packaging",
+                        "correct": false
+                    },
+                    {
+                        "text": "Protocol",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "3. Which single piece of equipment forms a component of local loop in the Internet Architecture",
+                "answers": [
+                    {
+                        "text": "Robot",
+                        "correct": false
+                    },
+                    {
+                        "text": "Anderoid",
+                        "correct": false
+                    },
+                    {
+                        "text": "Router",
+                        "correct": true
+                    },
+                    {
+                        "text": "Usenet",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "4. An __________ site provides information about a company but it makes the information available only to that company's employees mainly.",
+                "answers": [
+                    {
+                        "text": "Extranet",
+                        "correct": false
+                    },
+                    {
+                        "text": "Internet",
+                        "correct": false
+                    },
+                    {
+                        "text": "Extrinet",
+                        "correct": false
+                    },
+                    {
+                        "text": "Intranet",
+                        "correct": true
+                    }
+                ]
+            },
+            {
+                "question": "5.A ___________ is a program that can search a large database for specific information.",
+                "answers": [
+                    {
+                        "text": "Internet Explorer",
+                        "correct": false
+                    },
+                    {
+                        "text": "Website",
+                        "correct": false
+                    },
+                    {
+                        "text": "Search Engine",
+                        "correct": true
+                    },
+                    {
+                        "text": "Google Toolbar",
+                        "correct": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "number": 6,
+        "title": "Chapter 6 Quiz",
+        "items": [
+            {
+                "question": "1. A web ________ is a software application for retrieving, presenting, and traversing information resources on the World Wide Web.",
+                "answers": [
+                    {
+                        "text": "Browser",
+                        "correct": true
+                    },
+                    {
+                        "text": "Communicator",
+                        "correct": false
+                    },
+                    {
+                        "text": "Decoder",
+                        "correct": false
+                    },
+                    {
+                        "text": "Encoder",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "2.  _________folder contains the recently viewed Web pages.",
+                "answers": [
+                    {
+                        "text": "Explorer",
+                        "correct": false
+                    },
+                    {
+                        "text": "History",
+                        "correct": true
+                    },
+                    {
+                        "text": "Temporary Internet Files",
+                        "correct": false
+                    },
+                    {
+                        "text": "Windows",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "3. The first part of the URL  is __________.",
+                "answers": [
+                    {
+                        "text": "FQDN",
+                        "correct": false
+                    },
+                    {
+                        "text": "Protocol",
+                        "correct": true
+                    },
+                    {
+                        "text": "path",
+                        "correct": false
+                    },
+                    {
+                        "text": "folder",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "4._______Menu, allows you to create a list of favourite pages and  organize them into folders.",
+                "answers": [
+                    {
+                        "text": "File",
+                        "correct": false
+                    },
+                    {
+                        "text": "Edit",
+                        "correct": false
+                    },
+                    {
+                        "text": "Tools",
+                        "correct": false
+                    },
+                    {
+                        "text": "Favourites",
+                        "correct": true
+                    }
+                ]
+            },
+            {
+                "question": "5_______is the most poular Web browser on the Internet.",
+                "answers": [
+                    {
+                        "text": "Netscape Communicator",
+                        "correct": false
+                    },
+                    {
+                        "text": "Google Chrome",
+                        "correct": false
+                    },
+                    {
+                        "text": "Internet Explorer",
+                        "correct": true
+                    },
+                    {
+                        "text": "Mozilla Firefox",
+                        "correct": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "number": 7,
+        "title": "Chapter 7 Quiz",
+        "items": [
+            {
+                "question": "1. E-mail systems are based on a _____________ model.",
+                "answers": [
+                    {
+                        "text": "send-receive",
+                        "correct": false
+                    },
+                    {
+                        "text": "play-replay",
+                        "correct": false
+                    },
+                    {
+                        "text": "go-return",
+                        "correct": false
+                    },
+                    {
+                        "text": "store-forward",
+                        "correct": true
+                    }
+                ]
+            },
+            {
+                "question": "2.  __________ is a computer program used to manage email.",
+                "answers": [
+                    {
+                        "text": "Yahoo Client",
+                        "correct": false
+                    },
+                    {
+                        "text": "E-Mail Client",
+                        "correct": true
+                    },
+                    {
+                        "text": "Internet Client",
+                        "correct": false
+                    },
+                    {
+                        "text": "Computer Client",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "3.Mail Addresses are obtained when you click at ______ option in the home page of these websites.",
+                "answers": [
+                    {
+                        "text": "Login",
+                        "correct": false
+                    },
+                    {
+                        "text": "Sign Up",
+                        "correct": true
+                    },
+                    {
+                        "text": "Logout",
+                        "correct": false
+                    },
+                    {
+                        "text": "Sign Out",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "4. __________is a commonly-used term that refers to unsolicited emails.",
+                "answers": [
+                    {
+                        "text": "Blog",
+                        "correct": false
+                    },
+                    {
+                        "text": "Sent Mail",
+                        "correct": false
+                    },
+                    {
+                        "text": "Bulk",
+                        "correct": false
+                    },
+                    {
+                        "text": "Spam",
+                        "correct": true
+                    }
+                ]
+            },
+            {
+                "question": "5.Other name for a smiley is ________.",
+                "answers": [
+                    {
+                        "text": "Icon",
+                        "correct": false
+                    },
+                    {
+                        "text": "Folder",
+                        "correct": false
+                    },
+                    {
+                        "text": "Emoticon",
+                        "correct": true
+                    },
+                    {
+                        "text": "Directory",
+                        "correct": false
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "number": 8,
+        "title": "Chapter 8 Quiz",
+        "items": [
+            {
+                "question": "1. The extension of presentation file is ___________",
+                "answers": [
+                    {
+                        "text": ".DOC",
+                        "correct": false
+                    },
+                    {
+                        "text": ".XLS",
+                        "correct": false
+                    },
+                    {
+                        "text": ".PTP",
+                        "correct": false
+                    },
+                    {
+                        "text": "none of the above",
+                        "correct": true
+                    }
+                ]
+            },
+            {
+                "question": "2. Presentation is opened in  __________View.",
+                "answers": [
+                    {
+                        "text": "Slide",
+                        "correct": false
+                    },
+                    {
+                        "text": "Normal",
+                        "correct": true
+                    },
+                    {
+                        "text": "Outline",
+                        "correct": false
+                    },
+                    {
+                        "text": "Master",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "3. The first slide is the _________ Slide",
+                "answers": [
+                    {
+                        "text": "Initial",
+                        "correct": false
+                    },
+                    {
+                        "text": "Final",
+                        "correct": false
+                    },
+                    {
+                        "text": "Title",
+                        "correct": true
+                    },
+                    {
+                        "text": "Master",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "4. You can add animation effects and change play settings by clicking________________ button on the Slide Show menu",
+                "answers": [
+                    {
+                        "text": "Custom Animation",
+                        "correct": true
+                    },
+                    {
+                        "text": "Rehearse Timing",
+                        "correct": false
+                    },
+                    {
+                        "text": "Form Animation",
+                        "correct": false
+                    },
+                    {
+                        "text": "Develop Animation",
+                        "correct": false
+                    }
+                ]
+            },
+            {
+                "question": "5. You can see how your text looks on each slide in the ______pane.",
+                "answers": [
+                    {
+                        "text": "Icon",
+                        "correct": false
+                    },
+                    {
+                        "text": "Master",
+                        "correct": false
+                    },
+                    {
+                        "text": "Slide",
+                        "correct": true
+                    },
+                    {
+                        "text": "View",
+                        "correct": false
+                    }
+                ]
+            }
+        ]
+    }
+]
