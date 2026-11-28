@@ -1,6 +1,234 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chapter · English Computer Learning</title><link rel="stylesheet" href="assets/css/style.css"></head><body><header class="site-header"><a class="brand" href="index.html">📘 English Computer Learning</a><a class="home-link" href="index.html">All chapters</a><div class="audio-dock"><button class="audio-btn" id="bgmToggle" type="button" aria-pressed="false">♫ Play calm background music</button><label class="audio-label" for="bgmVolume">Volume</label><input id="bgmVolume" type="range" min="0" max="0.18" step="0.01" value="0.05" aria-label="Background music volume"></div></header><main class="reader"><nav class="breadcrumbs"><a href="index.html">Course</a> / <span id="crumb">Chapter</span></nav><div class="reader-head"><p class="eyebrow">LESSON</p><h1 id="chapterTitle">Loading chapter…</h1><p id="chapterSummary"></p></div><div id="lessonBody"></div><section id="quizArea" class="quiz-card"><h2>Chapter quiz</h2><p>Check your understanding with the original quiz questions.</p><button id="startQuiz" class="primary">Start quiz</button><div id="quizBody"></div></section><div class="chapter-controls"><a id="prevChapter" class="secondary">← Previous</a><a id="nextChapter" class="primary">Next chapter →</a></div></main><footer class="site-footer"><div class="footer-inner"><div class="footer-brand">NOOTECH COMPUTER CENTRE</div><p class="footer-about">Empowering learners with practical computer education and digital skills. Learn at your own pace and explore the course chapter by chapter.</p><p class="footer-credit">Developed by Mr. Sarbajit Senapati</p><p class="footer-note">© Nootech Computer Centre · Educational learning resource</p></div></footer><script src="assets/js/chapter.js"></script><script>
-(()=>{let ctx,master,osc1,osc2,gain1,gain2,lfo,lfoGain,playing=false;const btn=document.getElementById('bgmToggle'),vol=document.getElementById('bgmVolume');if(!btn||!vol)return;
-function start(){const AC=window.AudioContext||window.webkitAudioContext;if(!AC){btn.textContent='Background audio not supported';btn.disabled=true;return}ctx=new AC();master=ctx.createGain();master.gain.value=Number(vol.value);master.connect(ctx.destination);osc1=ctx.createOscillator();osc2=ctx.createOscillator();gain1=ctx.createGain();gain2=ctx.createGain();lfo=ctx.createOscillator();lfoGain=ctx.createGain();osc1.type='sine';osc2.type='sine';osc1.frequency.value=174.61;osc2.frequency.value=220;gain1.gain.value=.45;gain2.gain.value=.22;lfo.frequency.value=.07;lfoGain.gain.value=3;lfo.connect(lfoGain);lfoGain.connect(osc2.frequency);osc1.connect(gain1);osc2.connect(gain2);gain1.connect(master);gain2.connect(master);osc1.start();osc2.start();lfo.start();playing=true;btn.setAttribute('aria-pressed','true');btn.textContent='♫ Pause calm background music'}
-function stop(){if(ctx){ctx.close();ctx=null}playing=false;btn.setAttribute('aria-pressed','false');btn.textContent='♫ Play calm background music'}
-btn.addEventListener('click',async()=>{if(!playing){start();if(ctx&&ctx.state==='suspended')await ctx.resume()}else stop()});vol.addEventListener('input',()=>{if(master&&ctx)master.gain.setTargetAtTime(Number(vol.value),ctx.currentTime,.12)});})();
-</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Chapter · English Computer Learning</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html">
+            📘 English Computer Learning
+        </a>
+
+        <a class="home-link" href="index.html">
+            All chapters
+        </a>
+
+        <div class="audio-dock">
+            <button
+                class="audio-btn"
+                id="bgmToggle"
+                type="button"
+                aria-pressed="false"
+            >
+                ♫ Play calm background music
+            </button>
+
+            <label class="audio-label" for="bgmVolume">
+                Volume
+            </label>
+
+            <input
+                id="bgmVolume"
+                type="range"
+                min="0"
+                max="0.18"
+                step="0.01"
+                value="0.05"
+                aria-label="Background music volume"
+            >
+        </div>
+    </header>
+
+    <main class="reader">
+        <nav class="breadcrumbs">
+            <a href="index.html">Course</a>
+            /
+            <span id="crumb">Chapter</span>
+        </nav>
+
+        <div class="reader-head">
+            <p class="eyebrow">LESSON</p>
+            <h1 id="chapterTitle">Loading chapter…</h1>
+            <p id="chapterSummary"></p>
+        </div>
+
+        <div id="lessonBody"></div>
+
+        <section id="quizArea" class="quiz-card">
+            <h2>Chapter quiz</h2>
+
+            <p>
+                Check your understanding with the original quiz questions.
+            </p>
+
+            <button id="startQuiz" class="primary">
+                Start quiz
+            </button>
+
+            <div id="quizBody"></div>
+        </section>
+
+        <div class="chapter-controls">
+            <a id="prevChapter" class="secondary">
+                ← Previous
+            </a>
+
+            <a id="nextChapter" class="primary">
+                Next chapter →
+            </a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                NOOTECH COMPUTER CENTRE
+            </div>
+
+            <p class="footer-about">
+                Empowering learners with practical computer education and
+                digital skills. Learn at your own pace and explore the course
+                chapter by chapter.
+            </p>
+
+            <p class="footer-credit">
+                Developed by Mr. Sarbajit Senapati
+            </p>
+
+            <p class="footer-note">
+                © Nootech Computer Centre · Educational learning resource
+            </p>
+        </div>
+    </footer>
+
+    <!-- Ruffle configuration must come before the Ruffle loader. -->
+    <script>
+        window.RufflePlayer = window.RufflePlayer || {};
+
+        window.RufflePlayer.config = {
+            publicPath: "assets/ruffle/"
+        };
+    </script>
+
+    <!-- Load Ruffle before chapter.js uses it. -->
+    <script src="assets/ruffle/ruffle.js"></script>
+
+    <!-- Load chapter logic after Ruffle. -->
+    <script src="assets/js/chapter.js"></script>
+
+    <!-- Background music script. -->
+    <script>
+        (() => {
+            let ctx;
+            let master;
+            let osc1;
+            let osc2;
+            let gain1;
+            let gain2;
+            let lfo;
+            let lfoGain;
+            let playing = false;
+
+            const btn = document.getElementById("bgmToggle");
+            const vol = document.getElementById("bgmVolume");
+
+            if (!btn || !vol) return;
+
+            function start() {
+                const AC = window.AudioContext || window.webkitAudioContext;
+
+                if (!AC) {
+                    btn.textContent = "Background audio not supported";
+                    btn.disabled = true;
+                    return;
+                }
+
+                ctx = new AC();
+
+                master = ctx.createGain();
+                master.gain.value = Number(vol.value);
+                master.connect(ctx.destination);
+
+                osc1 = ctx.createOscillator();
+                osc2 = ctx.createOscillator();
+
+                gain1 = ctx.createGain();
+                gain2 = ctx.createGain();
+
+                lfo = ctx.createOscillator();
+                lfoGain = ctx.createGain();
+
+                osc1.type = "sine";
+                osc2.type = "sine";
+
+                osc1.frequency.value = 174.61;
+                osc2.frequency.value = 220;
+
+                gain1.gain.value = 0.45;
+                gain2.gain.value = 0.22;
+
+                lfo.frequency.value = 0.07;
+                lfoGain.gain.value = 3;
+
+                lfo.connect(lfoGain);
+                lfoGain.connect(osc2.frequency);
+
+                osc1.connect(gain1);
+                osc2.connect(gain2);
+
+                gain1.connect(master);
+                gain2.connect(master);
+
+                osc1.start();
+                osc2.start();
+                lfo.start();
+
+                playing = true;
+
+                btn.setAttribute("aria-pressed", "true");
+                btn.textContent = "♫ Pause calm background music";
+            }
+
+            function stop() {
+                if (ctx) {
+                    ctx.close();
+                    ctx = null;
+                }
+
+                playing = false;
+
+                btn.setAttribute("aria-pressed", "false");
+                btn.textContent = "♫ Play calm background music";
+            }
+
+            btn.addEventListener("click", async () => {
+                if (!playing) {
+                    start();
+
+                    if (ctx && ctx.state === "suspended") {
+                        await ctx.resume();
+                    }
+                } else {
+                    stop();
+                }
+            });
+
+            vol.addEventListener("input", () => {
+                if (master && ctx) {
+                    master.gain.setTargetAtTime(
+                        Number(vol.value),
+                        ctx.currentTime,
+                        0.12
+                    );
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
