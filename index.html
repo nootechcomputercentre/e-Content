@@ -183,205 +183,131 @@
     <!-- ================================================== -->
     <!-- RUFFLE FLASH EMULATOR -->
     <!-- ================================================== -->
+<!-- Ruffle Flash Emulator -->
+<script>
+    window.RufflePlayer = window.RufflePlayer || {};
 
-    <script src="assets/ruffle/ruffle.js"></script>
+    window.RufflePlayer.config = {
+        publicPath: "assets/ruffle/",
+        autoplay: "off",
+        unmuteOverlay: "visible",
+        warnOnUnsupportedContent: true
+    };
+</script>
 
+<script src="assets/ruffle/ruffle.js"></script>
 
-    <!-- ================================================== -->
-    <!-- EXISTING CHAPTER AND COURSE JAVASCRIPT -->
-    <!-- ================================================== -->
+<!-- Homepage Navigation and Course Loading -->
+<script src="assets/js/app.js"></script>
 
-    <script src="assets/js/chapter.js"></script>
+<!-- Background Music -->
+<script>
+    (() => {
+        let ctx, master;
+        let osc1, osc2;
+        let gain1, gain2;
+        let lfo, lfoGain;
+        let playing = false;
 
+        const btn = document.getElementById("bgmToggle");
+        const vol = document.getElementById("bgmVolume");
 
-    <!-- ================================================== -->
-    <!-- BACKGROUND MUSIC -->
-    <!-- ================================================== -->
+        if (!btn || !vol) return;
 
-    <script>
+        function start() {
+            const AC = window.AudioContext ||
+                       window.webkitAudioContext;
 
-        (() => {
-
-            let ctx;
-            let master;
-
-            let osc1;
-            let osc2;
-
-            let gain1;
-            let gain2;
-
-            let lfo;
-            let lfoGain;
-
-            let playing = false;
-
-            const btn = document.getElementById("bgmToggle");
-            const vol = document.getElementById("bgmVolume");
-
-            if (!btn || !vol) {
+            if (!AC) {
+                btn.textContent =
+                    "Background audio not supported";
+                btn.disabled = true;
                 return;
             }
 
+            ctx = new AC();
 
-            // Start Background Music
+            master = ctx.createGain();
+            master.gain.value = Number(vol.value);
+            master.connect(ctx.destination);
 
-            function start() {
+            osc1 = ctx.createOscillator();
+            osc2 = ctx.createOscillator();
 
-                const AC =
-                    window.AudioContext ||
-                    window.webkitAudioContext;
+            gain1 = ctx.createGain();
+            gain2 = ctx.createGain();
 
-                if (!AC) {
+            lfo = ctx.createOscillator();
+            lfoGain = ctx.createGain();
 
-                    btn.textContent =
-                        "Background audio not supported";
+            osc1.type = "sine";
+            osc2.type = "sine";
 
-                    btn.disabled = true;
+            osc1.frequency.value = 174.61;
+            osc2.frequency.value = 220;
 
-                    return;
-                }
+            gain1.gain.value = 0.45;
+            gain2.gain.value = 0.22;
 
-                ctx = new AC();
+            lfo.frequency.value = 0.07;
+            lfoGain.gain.value = 3;
 
-                master = ctx.createGain();
+            lfo.connect(lfoGain);
+            lfoGain.connect(osc2.frequency);
 
-                master.gain.value = Number(vol.value);
+            osc1.connect(gain1);
+            osc2.connect(gain2);
 
-                master.connect(ctx.destination);
+            gain1.connect(master);
+            gain2.connect(master);
 
+            osc1.start();
+            osc2.start();
+            lfo.start();
 
-                // First Oscillator
+            playing = true;
 
-                osc1 = ctx.createOscillator();
+            btn.setAttribute("aria-pressed", "true");
+            btn.textContent =
+                "♫ Pause calm background music";
+        }
 
-                gain1 = ctx.createGain();
-
-                osc1.type = "sine";
-
-                osc1.frequency.value = 174.61;
-
-                gain1.gain.value = 0.45;
-
-                osc1.connect(gain1);
-
-                gain1.connect(master);
-
-
-                // Second Oscillator
-
-                osc2 = ctx.createOscillator();
-
-                gain2 = ctx.createGain();
-
-                osc2.type = "sine";
-
-                osc2.frequency.value = 220;
-
-                gain2.gain.value = 0.22;
-
-                osc2.connect(gain2);
-
-                gain2.connect(master);
-
-
-                // Low Frequency Oscillator
-
-                lfo = ctx.createOscillator();
-
-                lfoGain = ctx.createGain();
-
-                lfo.frequency.value = 0.07;
-
-                lfoGain.gain.value = 3;
-
-                lfo.connect(lfoGain);
-
-                lfoGain.connect(osc2.frequency);
-
-
-                // Start Audio
-
-                osc1.start();
-
-                osc2.start();
-
-                lfo.start();
-
-                playing = true;
-
-                btn.setAttribute("aria-pressed", "true");
-
-                btn.textContent =
-                    "♫ Pause calm background music";
-
+        function stop() {
+            if (ctx) {
+                ctx.close();
+                ctx = null;
             }
 
+            playing = false;
 
-            // Stop Background Music
+            btn.setAttribute("aria-pressed", "false");
+            btn.textContent =
+                "♫ Play calm background music";
+        }
 
-            function stop() {
+        btn.addEventListener("click", async () => {
+            if (!playing) {
+                start();
 
-                if (ctx) {
-
-                    ctx.close();
-
-                    ctx = null;
-
+                if (ctx && ctx.state === "suspended") {
+                    await ctx.resume();
                 }
-
-                playing = false;
-
-                btn.setAttribute("aria-pressed", "false");
-
-                btn.textContent =
-                    "♫ Play calm background music";
-
+            } else {
+                stop();
             }
+        });
 
-
-            // Play / Pause Button
-
-            btn.addEventListener("click", async () => {
-
-                if (!playing) {
-
-                    start();
-
-                    if (ctx && ctx.state === "suspended") {
-
-                        await ctx.resume();
-
-                    }
-
-                } else {
-
-                    stop();
-
-                }
-
-            });
-
-
-            // Volume Control
-
-            vol.addEventListener("input", () => {
-
-                if (master && ctx) {
-
-                    master.gain.setTargetAtTime(
-                        Number(vol.value),
-                        ctx.currentTime,
-                        0.12
-                    );
-
-                }
-
-            });
-
-        })();
-
-    </script>
+        vol.addEventListener("input", () => {
+            if (master && ctx) {
+                master.gain.setTargetAtTime(
+                    Number(vol.value),
+                    ctx.currentTime,
+                    0.12
+                );
+            }
+        });
+    })();
+</script>
 
 </body>
 
