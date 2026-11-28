@@ -171,6 +171,9 @@ async function loadChapter() {
             // 7. LOAD LESSON TOPICS
             // ------------------------------------------------
 
+const pendingFlashLoads = [];
+
+            
             sectionData.topics.forEach((topicData, topicIndex) => {
 
                 // Create the topic article.
@@ -202,26 +205,17 @@ async function loadChapter() {
                 // 9. ADD FLASH ACTIVITY CONTAINER
                 // --------------------------------------------
 
-                if (topicData.legacy_media) {
+              if (topicData.legacy_media) {
+    const flashContainer =
+        topic.querySelector(".flash-player");
 
-                    const flashActivity =
-                        document.createElement("div");
+    const swfPath = topicData.legacy_media;
 
-                    flashActivity.className = "flash-activity";
-
-                    flashActivity.innerHTML = `
-                        <h4>Interactive Activity</h4>
-
-                        <div class="flash-player">
-                            <p class="legacy">
-                                Loading interactive activity...
-                            </p>
-                        </div>
-                    `;
-
-                    topic.appendChild(flashActivity);
-                }
-
+    pendingFlashLoads.push({
+        container: flashContainer,
+        swfPath: swfPath
+    });
+}
 
                 // --------------------------------------------
                 // 10. ADD TOPIC TO SECTION
@@ -255,6 +249,10 @@ async function loadChapter() {
             // ------------------------------------------------
 
             body.appendChild(section);
+
+            pendingFlashLoads.forEach(({ container, swfPath }) => {
+    loadFlashActivity(container, swfPath);
+});
 
         });
 
