@@ -205,17 +205,14 @@ const pendingFlashLoads = [];
                 // 9. ADD FLASH ACTIVITY CONTAINER
                 // --------------------------------------------
 
-              if (topicData.legacy_media) {
-    const flashContainer =
-        topic.querySelector(".flash-player");
+                if (topicData.legacy_media) {
+                    const flashContainer = document.createElement("div");
 
-    const swfPath = topicData.legacy_media;
+                    flashContainer.className = "flash-player";
+                    flashContainer.setAttribute("aria-label", "Flash activity");
 
-    pendingFlashLoads.push({
-        container: flashContainer,
-        swfPath: swfPath
-    });
-}
+                    topic.appendChild(flashContainer);
+                }
 
                 // --------------------------------------------
                 // 10. ADD TOPIC TO SECTION
@@ -225,22 +222,18 @@ const pendingFlashLoads = [];
 
 
                 // --------------------------------------------
-                // 11. LOAD FLASH ACTIVITY WITH RUFFLE
+                // 11. QUEUE FLASH ACTIVITY FOR LOADING
                 // --------------------------------------------
 
                 if (topicData.legacy_media) {
-
                     const flashContainer =
                         topic.querySelector(".flash-player");
 
-                    const swfPath = topicData.legacy_media;
-
-                    loadFlashActivity(
-                        flashContainer,
-                        swfPath
-                    );
+                    pendingFlashLoads.push({
+                        container: flashContainer,
+                        swfPath: topicData.legacy_media
+                    });
                 }
-
             });
 
 
@@ -251,8 +244,10 @@ const pendingFlashLoads = [];
             body.appendChild(section);
 
             pendingFlashLoads.forEach(({ container, swfPath }) => {
-    loadFlashActivity(container, swfPath);
-});
+                if (container && container.isConnected) {
+                    loadFlashActivity(container, swfPath);
+                }
+            });
 
         });
 
